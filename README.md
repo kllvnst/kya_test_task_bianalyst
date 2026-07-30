@@ -1,0 +1,1 @@
+# kya_test_task_bianalyst
